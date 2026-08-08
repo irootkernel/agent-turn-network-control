@@ -7,11 +7,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/memberruntime"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/protocol"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/registry"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/runner"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/storage"
+	"github.com/irootkernel/agent-turn-network-control/internal/memberruntime"
+	"github.com/irootkernel/agent-turn-network-control/internal/protocol"
+	"github.com/irootkernel/agent-turn-network-control/internal/registry"
+	"github.com/irootkernel/agent-turn-network-control/internal/runner"
+	"github.com/irootkernel/agent-turn-network-control/internal/storage"
 )
 
 const (

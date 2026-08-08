@@ -11,7 +11,7 @@ Current public names:
 - Control repo: `agent-turn-network-control`
 - Control CLI: `atn-control`
 - Control daemon: `atn-controld`
-- Current local control version: `v0.1.0`
+- Current local control version: `v0.1.1`
 - Companion Hermes plugin repo: `../agent-turn-network-plugin`, public name `atn-plugin`
 
 ## What this repository does
@@ -49,8 +49,8 @@ Discord/Hermes visible messages are evidence pointers, not lifecycle state.
 ## Install and local operation
 
 ```bash
-go install github.com/SeventeenthEarth/agent-turn-network-control/cmd/atn-control@v0.1.0
-go install github.com/SeventeenthEarth/agent-turn-network-control/cmd/atn-controld@v0.1.0
+go install github.com/irootkernel/agent-turn-network-control/cmd/atn-control@v0.1.1
+go install github.com/irootkernel/agent-turn-network-control/cmd/atn-controld@v0.1.1
 hash -r
 command -v atn-control
 command -v atn-controld
@@ -65,7 +65,7 @@ atn-controld version
 atn-control version --features --format json
 ```
 
-`go install github.com/SeventeenthEarth/agent-turn-network-control/...@v0.1.0`
+`go install github.com/irootkernel/agent-turn-network-control/...@v0.1.1`
 downloads the released control module and installs the operator binaries into the
 active Go binary directory such as `$(go env GOPATH)/bin`. Make sure that
 directory is on `PATH`; otherwise the shell may keep running an older
@@ -80,8 +80,8 @@ go version -m "$(command -v atn-controld)"
 Expected output for this release line:
 
 ```text
-atn-control version=v0.1.0 protocol_version=atn-protocol-v1alpha0 schema_version=1
-atn-controld version=v0.1.0 protocol_version=atn-protocol-v1alpha0 schema_version=1
+atn-control version=v0.1.1 protocol_version=atn-protocol-v1alpha0 schema_version=1
+atn-controld version=v0.1.1 protocol_version=atn-protocol-v1alpha0 schema_version=1
 ```
 
 `init` creates a local data home and a disabled sample `registry.yaml` only when

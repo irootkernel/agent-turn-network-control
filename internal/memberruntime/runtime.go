@@ -10,8 +10,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/protocol"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/storage"
+	"github.com/irootkernel/agent-turn-network-control/internal/protocol"
+	"github.com/irootkernel/agent-turn-network-control/internal/storage"
 )
 
 var ErrDurableFailureRecorded = errors.New("durable fail event recorded")

@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/protocol"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/registry"
+	"github.com/irootkernel/agent-turn-network-control/internal/protocol"
+	"github.com/irootkernel/agent-turn-network-control/internal/registry"
 )
 
 func CreateSession(dataHome string, loaded *registry.LoadedRegistry, spec SessionSpec, runtime registry.Runtime) (*SessionMetadata, AppendResult, error) {

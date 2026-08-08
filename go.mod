@@ -1,4 +1,4 @@
-module github.com/SeventeenthEarth/agent-turn-network-control
+module github.com/irootkernel/agent-turn-network-control
 
 go 1.25.0
 

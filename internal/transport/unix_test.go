@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/protocol"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/registry"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/transport"
+	"github.com/irootkernel/agent-turn-network-control/internal/protocol"
+	"github.com/irootkernel/agent-turn-network-control/internal/registry"
+	"github.com/irootkernel/agent-turn-network-control/internal/transport"
 )
 
 func TestIntegrationSocketPathAndRuntimeDirAreOwnerOnly(t *testing.T) {

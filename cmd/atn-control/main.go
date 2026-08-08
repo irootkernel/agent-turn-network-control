@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/command"
+	"github.com/irootkernel/agent-turn-network-control/internal/command"
 )
 
 func main() {

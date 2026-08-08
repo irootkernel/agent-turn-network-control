@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"time"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/registry"
+	"github.com/irootkernel/agent-turn-network-control/internal/registry"
 )
 
 type SessionType string

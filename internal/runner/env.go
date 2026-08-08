@@ -4,7 +4,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/registry"
+	"github.com/irootkernel/agent-turn-network-control/internal/registry"
 )
 
 func EnvForMember(member registry.Member, runtime registry.Runtime) []string {

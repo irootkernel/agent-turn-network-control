@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/protocol"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/registry"
+	"github.com/irootkernel/agent-turn-network-control/internal/protocol"
+	"github.com/irootkernel/agent-turn-network-control/internal/registry"
 )
 
 func TestUnitRUNFIX014RunnerFailureThenFallbackSpeechDoesNotPassSelectedRunner(t *testing.T) {

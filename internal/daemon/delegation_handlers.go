@@ -4,9 +4,9 @@ import (
 	"encoding/json"
 	"strings"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/protocol"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/registry"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/storage"
+	"github.com/irootkernel/agent-turn-network-control/internal/protocol"
+	"github.com/irootkernel/agent-turn-network-control/internal/registry"
+	"github.com/irootkernel/agent-turn-network-control/internal/storage"
 )
 
 func (s *Server) handleDelegateNew(request protocol.CommandRequest) protocol.CommandResponse {

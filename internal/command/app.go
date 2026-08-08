@@ -12,11 +12,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/daemon"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/protocol"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/registry"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/storage"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/transport"
+	"github.com/irootkernel/agent-turn-network-control/internal/daemon"
+	"github.com/irootkernel/agent-turn-network-control/internal/protocol"
+	"github.com/irootkernel/agent-turn-network-control/internal/registry"
+	"github.com/irootkernel/agent-turn-network-control/internal/storage"
+	"github.com/irootkernel/agent-turn-network-control/internal/transport"
 )
 
 // App describes a minimal local-only command surface for the ATN binary.

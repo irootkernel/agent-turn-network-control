@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/registry"
+	"github.com/irootkernel/agent-turn-network-control/internal/registry"
 )
 
 const selectedRunnerPromptEvidenceEventType = "selected_runner_prompt_evidence"

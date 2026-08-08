@@ -9,8 +9,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/runner"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/storage"
+	"github.com/irootkernel/agent-turn-network-control/internal/runner"
+	"github.com/irootkernel/agent-turn-network-control/internal/storage"
 )
 
 // ParticipantSession is the control-owned PRSLR-004 local participant runtime

@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/protocol"
+	"github.com/irootkernel/agent-turn-network-control/internal/protocol"
 )
 
 func TestUnitExitTaxonomyAndStructuredUnsupportedFeature(t *testing.T) {

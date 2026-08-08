@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/command"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/registry"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/transport"
+	"github.com/irootkernel/agent-turn-network-control/internal/command"
+	"github.com/irootkernel/agent-turn-network-control/internal/registry"
+	"github.com/irootkernel/agent-turn-network-control/internal/transport"
 )
 
 func TestUnitATN004CanonicalBinarySurfacesHaveNoLegacyPublicAliases(t *testing.T) {

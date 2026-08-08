@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/protocol"
-	"github.com/SeventeenthEarth/agent-turn-network-control/internal/storage"
+	"github.com/irootkernel/agent-turn-network-control/internal/protocol"
+	"github.com/irootkernel/agent-turn-network-control/internal/storage"
 )
 
 func TestRuntimeReplayFirstThenLiveAckAndPersist(t *testing.T) {

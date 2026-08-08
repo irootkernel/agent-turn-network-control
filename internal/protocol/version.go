@@ -8,7 +8,7 @@ const (
 	ProtocolVersion = "atn-protocol-v1alpha0"
 
 	// ControlVersion is the semantic version shared by the local CLI and daemon binaries.
-	ControlVersion = "v0.1.0"
+	ControlVersion = "v0.1.1"
 
 	// DaemonVersion is reported by daemon compatibility/version surfaces.
 	DaemonVersion = ControlVersion
